@@ -1,0 +1,152 @@
+generator,condition,id,claim,supported,text,labelled_by
+smollm2,hybrid+rerank,q01,0,1,The maximum line length for PEP 8 is 79 characters.,Claude
+smollm2,hybrid+rerank,q02,0,0,The PEP 8 style guide is designed to be flexible and adaptable to different coding styles.,Claude
+smollm2,hybrid+rerank,q02,1,0,"It allows for a wide range of coding styles to be used, including those that may not be widely adopted.",Claude
+smollm2,hybrid+rerank,q02,2,0,"The guidelines are designed to allow for a wide range of coding styles to be used, including those that may not be widely adopted.",Claude
+smollm2,hybrid+rerank,q03,0,0,The best place to put the plus sign is in the beginning of the line where you're listing the sum of multiple lines.,Claude
+smollm2,hybrid+rerank,q03,1,0,The plus sign is only needed when you're listing a single line.,Claude
+smollm2,hybrid+rerank,q04,0,0,The docstring should use raw triple double quotes when the string contains single or double quote characters.,Claude
+smollm2,hybrid+rerank,q04,1,0,The docstring should use raw triple double quotes when the string contains double quote characters.,Claude
+smollm2,hybrid+rerank,q04,2,0,The docstring should use raw triple double quotes when the string contains triple quote characters.,Claude
+smollm2,hybrid+rerank,q05,0,0,The one-line docstring is not pointless because it allows for a one-line summary of the function's parameters to be printed to the console.,Claude
+smollm2,hybrid+rerank,q05,1,0,This is a feature of Python that allows for a one-line summary of the function's parameters to be printed to the console.,Claude
+smollm2,hybrid+rerank,q06,0,1,The key in pyvenv.cfg points to the Python installation the environment was created from.,Claude
+smollm2,hybrid+rerank,q07,0,0,The venv module provides a simple API that allows you to create a virtual environment in a folder that already exists.,Claude
+smollm2,hybrid+rerank,q07,1,0,This is a feature of the Python Virtual Environment (PVI) module.,Claude
+smollm2,hybrid+rerank,q07,2,0,The venv module also provides a module-level create function that allows you to create a virtual environment in a folder that already exists.,Claude
+smollm2,hybrid+rerank,q08,0,1,The version specifier ~= 1.4.5 is equivalent to the version specifier ~= 1.4.5.,Claude
+smollm2,hybrid+rerank,q08,1,0,The version specifier ~= 1.4.5 is a variant of the version specifier ~= 1.4.5 that uses the version specifier ~= 1.4.5.,Claude
+smollm2,hybrid+rerank,q09,0,0,"The project uses a date-based release numbering system, which allows them to switch to a new release without looking older.",Claude
+smollm2,hybrid+rerank,q09,1,0,"This is achieved by using a date-based release numbering system, which allows them to switch to a new release without looking older.",Claude
+smollm2,hybrid+rerank,q10,0,0,The PEP 440 version identification and dependency specification is designed to allow the use of suffixes that are not immediately adjacent to each other.,Claude
+smollm2,hybrid+rerank,q10,1,0,The implicit release number is a special case where the suffixes are not immediately adopted.,Claude
+smollm2,hybrid+rerank,q11,0,0,The answer is no.,Claude
+smollm2,hybrid+rerank,q11,1,0,"The type of the coroutine is not a coroutine type, but a generator type.",Claude
+smollm2,hybrid+rerank,q11,2,0,"The type of the coroutine is not a generator type, but a coroutine type.",Claude
+smollm2,hybrid+rerank,q11,3,0,"The type of the coroutine is not a generator type, but a generator type.",Claude
+smollm2,hybrid+rerank,q12,0,0,The type checking module in Python is defined by the `typing` module.,Claude
+smollm2,hybrid+rerank,q12,1,0,The `typing` module provides a type checker that can check the type of a value at runtime.,Claude
+smollm2,hybrid+rerank,q12,2,0,It provides a type checker that can check the type of a value at runtime.,Claude
+smollm2,hybrid+rerank,q13,0,0,You can use the `no_type_check` decorator to annotate a function that always raises a `TypeError` and never gives control back.,Claude
+smollm2,hybrid+rerank,q14,0,1,The answer to your question is yes.,Claude
+smollm2,hybrid+rerank,q14,1,0,The reason is that the f-string's own quote character is not allowed to be used as a replacement quote character.,Claude
+smollm2,hybrid+rerank,q14,2,0,This is because the f-string's own quote character is a special type of quote that is not allowed to be used as a replacement quote character.,Claude
+smollm2,hybrid+rerank,q15,0,1,"Yes, backslashes allowed inside the expression part of an f-string.",Claude
+smollm2,hybrid+rerank,q15,1,0,"The reason for this is that the f-string is a literal string, and the f-string is a string literal, which is a literal string literal.",Claude
+smollm2,hybrid+rerank,q15,2,0,"The f-string is a string literal, which is a literal string literal.",Claude
+smollm2,hybrid+rerank,q15,3,0,"The f-string is a string literal, which is a string literal literal.",Claude
+smollm2,hybrid+rerank,q16,0,0,The answer is: 2,Claude
+smollm2,hybrid+rerank,q16,1,0,The reason for this answer is that the PEP 701 specification does not specify a maximum nesting depth of 2.,Claude
+smollm2,hybrid+rerank,q16,2,1,This is because the current implementation in Python does not allow arbitrary nesting of expressions.,Claude
+smollm2,hybrid+rerank,q16,3,1,The PEP 701 specification does not specify a maximum nesting depth of 2.,Claude
+smollm2,hybrid+rerank,q17,0,0,The correct way to get a literal brace character in the output of an f-string is to use the f-string itself.,Claude
+smollm2,hybrid+rerank,q18,0,0,[build-system],Claude
+smollm2,hybrid+rerank,q18,1,1,This is the key that is used to specify the minimum build requirements for the build system to execute.,Claude
+smollm2,hybrid+rerank,q18,2,1,The build-system table is used to store build-related data.,Claude
+smollm2,hybrid+rerank,q19,0,0,The authors chose to use JSON instead of TOML for the file format.,Claude
+smollm2,hybrid+rerank,q19,1,0,"JSON is a lightweight, flexible, and easy-to-use data format that can be easily parsed and interpreted.",Claude
+smollm2,hybrid+rerank,q19,2,0,JSON is also a standard data format that is widely adopted in Python.,Claude
+smollm2,hybrid+rerank,q19,3,0,The TOML format is a standard data format that is widely adopted in Python.,Claude
+smollm2,hybrid+rerank,q20,0,0,"The most type checkers can do is to treat isinstance(obj, Protocol) roughly as a simpler way to write hasattr(x, '__iter__') and hasattr(x, '__next__').",Claude
+smollm2,hybrid+rerank,q20,1,0,"- The default behavior of isinstance() is to return a boolean value, which is not a boolean. - The default behavior of issubclass()",Claude
+smollm2,hybrid+rerank,q22,0,0,The exception that is raised when a field's default value is a list is `TypeError: can only concatenate list with None`.,Claude
+smollm2,hybrid+rerank,q22,1,1,The `MISSING` value is a sentinel object used to detect if the default and default_factory parameters are provided.,Claude
+smollm2,hybrid+rerank,q23,0,0,The exception that is raised when assigning to a field of a frozen data class is,Claude
+smollm2,hybrid+rerank,q23,1,0,The exception is a special exception that is raised when a class is frozen and the __getattr__ method is not defined.,Claude
+smollm2,hybrid+rerank,q23,2,0,This is a special exception that is raised when a class is frozen and the __getattr__ method is not defined.,Claude
+smollm2,hybrid+rerank,q24,0,1,You can use the `asdict()` function to create a new dict of the field values.,Claude
+smollm2,hybrid+rerank,q25,0,0,"The formal name of the walrus operator construct is ""The walrus operator"" (PEP 695).",Claude
+smollm2,hybrid+rerank,q26,0,0,The original code (EXPR) uses a list comprehension to create a generator expression.,Claude
+smollm2,hybrid+rerank,q26,1,0,"The generator expression is defined inside the list comprehension, but it's not the original code that uses the list comprehension.",Claude
+smollm2,hybrid+rerank,q26,2,0,"It's the original code that uses the list comprehension, but it's not the original code that uses the list comprehension.",Claude
+smollm2,hybrid+rerank,q27,0,0,The value of the first dictionary is preserved.,Claude
+smollm2,hybrid+rerank,q27,1,0,The second dictionary is not preserved.,Claude
+smollm2,hybrid+rerank,q27,2,1,"The first dictionary is merged with the pipe operator, which is a feature of the PEP 584 specification.",Claude
+smollm2,hybrid+rerank,q27,3,1,"The second dictionary is merged with the pipe operator, which is a feature of the PEP 584 specification.",Claude
+smollm2,hybrid+rerank,q28,0,1,The order of the operands matters in a dict union.,Claude
+smollm2,hybrid+rerank,q28,1,0,"The dict.update method returns a new dict, so the order of the operands is not preserved.",Claude
+smollm2,hybrid+rerank,q29,0,0,The answer is no.,Claude
+smollm2,hybrid+rerank,q29,1,0,"The type hinting system is designed to help developers write more readable code, not to make it harder to use.",Claude
+smollm2,hybrid+rerank,q29,2,1,"The type hinting system is designed to allow developers to use the same type syntax in all contexts, and to allow for type aliasing and casting.",Claude
+smollm2,hybrid+rerank,q30,0,0,The PEP 585 design is rejected because of the new syntax to allow parameters to be passed to the `isinstance()` function.,Claude
+smollm2,hybrid+rerank,q30,1,0,"The new syntax allows for parameterized collections, which is similar to the old one, but with the added flexibility to allow parameters to be passed to the `isinstance()` function.",Claude
+smollm2,hybrid+rerank,q31,0,1,The answer to this question is that a TypedDict object has a `dict` type.,Claude
+smollm2,hybrid+rerank,q32,0,0,"To allow callers to leave out any key of a typed dictionary, you can use a decorator that takes a `typing.Decorator` instance and a `typing.List` of keys.",Claude
+smollm2,hybrid+rerank,q33,0,1,The answer is: 5 years.,Claude
+smollm2,hybrid+rerank,q35,0,1,The answer is: 2 years.,Claude
+smollm2,hybrid+rerank,q36,0,0,This is the recommended way to write Optional[int] in modern Python.,Claude
+smollm2,hybrid+rerank,q37,0,0,"The reason for lstrip eating more characters than the prefix you gave it is that the prefix is a set of characters, while the lstrip is a set of characters that are removed.",Claude
+smollm2,hybrid+rerank,q37,1,0,"The lstrip is a set of characters that are removed, while the prefix is a set of characters that are not removed.",Claude
+smollm2,hybrid+rerank,q38,0,0,The zip.strict argument is a special method that is implemented as a classmethod.,Claude
+smollm2,hybrid+rerank,q38,1,0,"It is not a built-in function, but rather a special method of the zip type.",Claude
+smollm2,hybrid+rerank,q38,2,0,The zip.strict argument is a special method of the zip type that is implemented as a classmethod.,Claude
+smollm2,hybrid+rerank,q38,3,0,"It is not a built-in function, but rather a special method of the zip type that is implemented as a classmethod.",Claude
+smollm2,hybrid+rerank,q39,0,0,The content type that must be assumed is text/rst.,Claude
+smollm2,hybrid+rerank,q39,1,0,The readme file is a text file that contains the content type of the full description.,Claude
+smollm2,hybrid+rerank,q39,2,0,This is a text file that is not a file with a specific file type.,Claude
+smollm2,hybrid+rerank,q39,3,0,The text file is a text file that is not a file with a specific file type.,Claude
+smollm2,hybrid+rerank,q39,4,0,The readme file is a text file that is not a file with a specific file type.,Claude
+smollm2,hybrid+rerank,q40,0,1,The authors of PEP 621 chose to define the `name` field as the only one that must always be defined statically.,Claude
+smollm2,hybrid+rerank,q40,1,0,This is a key aspect of the PEP 621 design goal.,Claude
+smollm2,hybrid+rerank,q40,2,0,"The other two fields must always be defined statically, but they are not the only ones.",Claude
+smollm2,hybrid+rerank,q40,3,0,The other two fields must always be defined statically.,Claude
+smollm2,hybrid+rerank,q41,0,1,The match statement can have one irrefutable case block.,Claude
+smollm2,hybrid+rerank,q41,1,0,"The match statement is a new alternative to the traditional match statement, and it is not a replacement for the traditional match statement.",Claude
+smollm2,hybrid+rerank,q42,0,1,"Yes, a variable called match will still work in Python 3.10 and later.",Claude
+smollm2,hybrid+rerank,q43,0,0,The exception groups in PEP 654 are defined to match the exception groups defined in PEP 8.,Claude
+smollm2,hybrid+rerank,q44,0,0,"Yes, it is legal to have a normal except clause and an except* clause on one try.",Claude
+smollm2,hybrid+rerank,q44,1,0,The reason is that the except* clause is a special type of except* clause that is introduced in the try-except statement.,Claude
+smollm2,hybrid+rerank,q44,2,0,The except* clause is a special type of try-except statement that is introduced in the except* clause.,Claude
+smollm2,hybrid+rerank,q45,0,1,Quickening is a process of replacing slow instructions with faster variants in the context of the PEP 659 Specialization Adaptive Interpreter.,Claude
+smollm2,hybrid+rerank,q46,0,0,The interpreter does not perform any type guess during quickening.,Claude
+smollm2,hybrid+rerank,q46,1,0,"Instead, it uses a process called ""quickening"" to determine the type of instruction that is being executed.",Claude
+smollm2,hybrid+rerank,q46,2,0,"When a new instruction is executed, the interpreter uses a process called ""quickening"" to determine the type of instruction that is being executed.",Claude
+smollm2,hybrid+rerank,q46,3,0,This process involves determining the type of instruction that is being executed based on the type of the instruction that is being executed.,Claude
+smollm2,hybrid+rerank,q47,0,0,The marker file that stops pip installing into the system Python is a Python package that is not a Python package.,Claude
+smollm2,hybrid+rerank,q48,0,0,The flag `--overrides-pip-pip=no` overrides the flag `--pip-pip=no` on the command line.,Claude
+smollm2,hybrid+rerank,q48,1,0,The `--pip-pip=no` flag is a feature of the `pip` command that allows you to specify a `--overrides-pip-pip=no` flag to prevent the `pip` command from installing globally on your machine.,Claude
+smollm2,hybrid+rerank,q49,0,0,"Yes, tomllib can write TOML files.",Claude
+smollm2,hybrid+rerank,q49,1,0,The reason for including TOML in the standard library is to provide a style-preserving way to read and parse toml files.,Claude
+smollm2,hybrid+rerank,q49,2,0,The reason for including a parser for writing toml files is to allow for a style-preserving way to read and parse toml files.,Claude
+smollm2,hybrid+rerank,q50,0,0,"The TOML specification uses the word ""SHOULD"", however, implying a recommendation that users should use decimal.Decimal, which is a Python type that can be used to represent decimal numbers.",Claude
+smollm2,hybrid+rerank,q51,0,0,"The ""main"" interpreter will not be able to import an incompatible extension that is defined in a module that is not a PyInterpreterState.",Claude
+smollm2,hybrid+rerank,q51,1,0,This is a per-interpreter GIL limitation.,Claude
+smollm2,hybrid+rerank,q53,0,0,The single-threaded slowdown caused by removing the GIL from Python 3.12 is 6% compared to 5% for single-threaded performance.,Claude
+smollm2,hybrid+rerank,q54,0,0,The most suitable memory allocator to replace pymalloc in the no-GIL build would be,Claude
+smollm2,hybrid+rerank,q54,1,0,[PEP 684 - A Per-Interpreter GIL > Memory Allocators],Claude
+smollm2,hybrid+rerank,q54,2,1,This would require a re-implementation of the allocator and the memory allocator to be thread-safe.,Claude
+smollm2,hybrid+rerank,q55,0,0,The PEP 709-PEP 1172-1173-1174-1175-1176-1177-1178-1179-1180-1181-1182-1183-1184-1185-1186-1187-1188-,Claude
+smollm2,hybrid+rerank,q56,0,1,"# /// script # dependencies = [ # ""requests<3"", # ""rich"", # ] # requires-python = "">=3.11"" # ///",Claude
+smollm2,hybrid+rerank,q57,0,0,"When a script has multiple metadata blocks of the same type, tools MUST not read from metadata blocks with types that have not been standardized by this PEP.",Claude
+smollm2,hybrid+rerank,q57,1,0,The PEP 723-style script metadata block must not contain any type that is not standardized by this PEP.,Claude
+smollm2,hybrid+rerank,q58,0,0,The answer to the question is: 7.8,Claude
+smollm2,hybrid+rerank,q58,1,0,"The JIT is 7.8% of the total memory usage, which is 2.2 GB.",Claude
+smollm2,hybrid+rerank,q59,0,1,The JIT is currently not ready for real deployments.,Claude
+smollm2,hybrid+rerank,q59,1,1,The JIT is not ready for real deployments because it is not ready for real deployments.,Claude
+smollm2,hybrid+rerank,q60,0,0,The build-system table and the project table of pyproject.toml are two separate PEPs introduced by the PEP 621-style PEP 518-style PEP 518.,Claude
+smollm2,hybrid+rerank,q60,1,0,"The PEP 518-style PEP 518 is a PEP 518-style PEP 518 that defines the project table, which is a table that defines the project metadata.",Claude
+smollm2,hybrid+rerank,q61,0,0,The per-interpreter GIL and the no-GIL build differ in the way they handle threads.,Claude
+smollm2,hybrid+rerank,q61,1,0,"The per-interpreter GIL is designed to allow threads to share data, but it does not allow threads to share data across multiple threads.",Claude
+smollm2,hybrid+rerank,q61,2,0,"This is because the per-interpreter GIL is designed to allow threads to share data, but it does not allow threads to share data across multiple threads.",Claude
+smollm2,hybrid+rerank,q62,0,1,"The match and case keywords are soft keywords, i.e. they are not reserved words in other grammatical contexts (including at the start of a line if there is no colon where expected).",Claude
+smollm2,hybrid+rerank,q62,1,1,"This implies that they are recognized as keywords when part of a match statement or case block only, and are allowed to be used in all other contexts as variable or argument names.",Claude
+smollm2,hybrid+rerank,q63,0,0,"To mark a single TypedDict key as read-only, you can use the `setattr` function.",Claude
+smollm2,hybrid+rerank,q63,1,0,This will set the `read_only` attribute of the `TypedDict` to `False`.,Claude
+smollm2,hybrid+rerank,q64,0,1,The PEP 498 - Literal String Interpolation - F-Strings is a new way to format strings in Python.,Claude
+smollm2,hybrid+rerank,q65,0,0,The CPython implementation of f-strings is based on a hash function that is used to create a hash of the string.,Claude
+smollm2,hybrid+rerank,q65,1,0,"This hash is used to create a hash of the string literal, which is then used to create a hash of the string literal.",Claude
+smollm2,hybrid+rerank,q65,2,0,The hash function used by CPython is a hash function that is implemented in a way that is similar to the hash function used by the Python interpreter.,Claude
+smollm2,hybrid+rerank,q66,0,0,The largest file PyPI lets you upload is 1.1.1.,Claude
+smollm2,hybrid+rerank,q67,0,0,The default recursion limit in Python is 1000.,Claude
+smollm2,hybrid+rerank,q67,1,0,The default recursion limit is 1000.,Claude
+smollm2,hybrid+rerank,q68,0,0,The PEP 440 change to the version identification and dependency specification was made to match the version of setuptools 8.0 to the version of setuptools 8.0.,Claude
+smollm2,hybrid+rerank,q68,1,0,The PEP 440 change was made to match the version of setuptools 8.0 to the version of setuptools 8.0.,Claude
+smollm2,hybrid+rerank,q69,0,0,You can set a timeout on an asyncio task using the `asyncio.set_event_loop_timeout` function.,Claude
+smollm2,hybrid+rerank,q70,0,0,"The release manager for Python 3.14 is the Python 3.14 release manager, who is the active release manager.",Claude
+smollm2,hybrid+rerank,q71,0,0,The official file name of the standard Python lock file is `lock.py`,Claude
+smollm2,hybrid+rerank,q72,0,0,"To create a subinterpreter from Python code with the standard library, you can use the `inspect` module.",Claude
+smollm2,hybrid+rerank,q73,0,0,The answer is: 1000.,Claude
+smollm2,hybrid+rerank,q73,1,1,The PEP 709 - Inlined comprehensions > Reference Implementation is a reference implementation in the form of a PR against the CPython main branch that passes all tests.,Claude
+smollm2,hybrid+rerank,q73,2,1,The reference implementation performs the comprehensions benchmark in the pyperformance benchmark suite.,Claude
+smollm2,hybrid+rerank,q74,0,0,You can use a decorator to check if a method is callable before it is called.,Claude
+smollm2,hybrid+rerank,q74,1,0,This can be done by adding a `@pytest.mark.parametrize` decorator that takes a function and returns a decorator that can be used to check if the method is callable.,Claude
